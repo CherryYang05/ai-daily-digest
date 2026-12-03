@@ -1563,5 +1563,176 @@
       "系统"
     ],
     "priority": "P1 核心"
+  },
+  {
+    "id": "radar_20261128_andrei_filatov",
+    "name": "Andrei Filatov · Blog",
+    "htmlUrl": "https://anvilarth.github.io/blog.html",
+    "xmlUrl": null,
+    "enabled": true,
+    "health": "可读取",
+    "fetchMethod": "网页",
+    "type": "个人博客",
+    "topics": [
+      "AI/ML",
+      "AI infra",
+      "Agent"
+    ],
+    "priority": "P2 重点"
+  },
+  {
+    "id": "radar_20261128_baseten",
+    "name": "Baseten · Blog",
+    "htmlUrl": "https://www.baseten.co/blog/",
+    "xmlUrl": null,
+    "enabled": true,
+    "health": "可读取",
+    "fetchMethod": "网页",
+    "type": "官方技术博客",
+    "topics": [
+      "AI infra",
+      "AI/ML",
+      "Agent",
+      "工程"
+    ],
+    "priority": "P1 核心"
+  },
+  {
+    "id": "radar_20261128_cartesia",
+    "name": "Cartesia · Blog / Research",
+    "htmlUrl": "https://www.cartesia.ai/blog",
+    "xmlUrl": null,
+    "enabled": true,
+    "health": "可读取",
+    "fetchMethod": "网页",
+    "type": "官方技术博客",
+    "topics": [
+      "AI/ML",
+      "AI infra"
+    ],
+    "priority": "P2 重点"
+  },
+  {
+    "id": "radar_20261128_chinmay_karkar",
+    "name": "Chinmay Karkar · Notes",
+    "htmlUrl": "https://chinmaykarkar.com/blog/",
+    "xmlUrl": null,
+    "enabled": true,
+    "health": "可读取",
+    "fetchMethod": "网页",
+    "type": "个人博客",
+    "topics": [
+      "AI/ML",
+      "Agent"
+    ],
+    "priority": "P2 重点"
+  },
+  {
+    "id": "radar_20261128_goodfire",
+    "name": "Goodfire · Research",
+    "htmlUrl": "https://www.goodfire.com/research",
+    "xmlUrl": null,
+    "enabled": true,
+    "health": "可读取",
+    "fetchMethod": "网页",
+    "type": "官方技术博客",
+    "topics": [
+      "AI/ML"
+    ],
+    "priority": "P3 常规"
+  },
+  {
+    "id": "radar_20261128_linum",
+    "name": "Linum · Field Notes",
+    "htmlUrl": "https://www.linum.ai/field-notes",
+    "xmlUrl": "https://www.linum.ai/feed.xml",
+    "enabled": true,
+    "health": "可读取",
+    "fetchMethod": "RSS/Atom",
+    "type": "官方技术博客",
+    "topics": [
+      "AI/ML",
+      "AI infra"
+    ],
+    "priority": "P2 重点"
+  },
+  {
+    "id": "radar_20261128_lmms_lab",
+    "name": "LMMs-Lab · Posts",
+    "htmlUrl": "https://www.lmms-lab.com/posts/",
+    "xmlUrl": null,
+    "enabled": true,
+    "health": "可读取",
+    "fetchMethod": "网页",
+    "type": "官方技术博客",
+    "topics": [
+      "AI/ML",
+      "Agent"
+    ],
+    "priority": "P2 重点"
+  },
+  {
+    "id": "radar_20261128_nikita_pavlichenko",
+    "name": "Nikita Pavlichenko · Writing",
+    "htmlUrl": "https://www.nikita-pavlichenko.com/blog",
+    "xmlUrl": "https://www.nikita-pavlichenko.com/feed.xml",
+    "enabled": true,
+    "health": "可读取",
+    "fetchMethod": "RSS/Atom",
+    "type": "个人博客",
+    "topics": [
+      "AI/ML",
+      "AI infra"
+    ],
+    "priority": "P2 重点"
+  },
+  {
+    "id": "radar_20261128_paper_instruments",
+    "name": "Paper Instruments · Research",
+    "htmlUrl": "https://www.paperinstruments.com/blog",
+    "xmlUrl": null,
+    "enabled": true,
+    "health": "可读取",
+    "fetchMethod": "网页",
+    "type": "官方技术博客",
+    "topics": [
+      "AI/ML",
+      "AI infra",
+      "Agent"
+    ],
+    "priority": "P2 重点"
+  },
+  {
+    "id": "radar_20261128_replit_frontier",
+    "name": "Replit · Frontier",
+    "htmlUrl": "https://frontier.replit.com/",
+    "xmlUrl": "https://frontier.replit.com/rss.xml",
+    "enabled": true,
+    "health": "可读取",
+    "fetchMethod": "网页",
+    "type": "官方技术博客",
+    "topics": [
+      "Agent",
+      "AI infra",
+      "工程",
+      "系统"
+    ],
+    "priority": "P2 重点"
+  },
+  {
+    "id": "radar_20261128_thinking_machines",
+    "name": "Thinking Machines Lab · Connectionism",
+    "htmlUrl": "https://thinkingmachines.ai/blog/",
+    "xmlUrl": null,
+    "enabled": true,
+    "health": "可读取",
+    "fetchMethod": "网页",
+    "type": "官方技术博客",
+    "topics": [
+      "AI infra",
+      "AI/ML",
+      "系统"
+    ],
+    "priority": "P1 核心"
   }
 ]
